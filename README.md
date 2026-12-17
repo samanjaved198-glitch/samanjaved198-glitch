@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Saman Javed
 
-<!--
-**samanjaved198-glitch/samanjaved198-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer and final-year Computer Science student at Jinnah University for Women, Karachi.
+I build clean, responsive web apps with React and mobile apps with Flutter.
 
-Here are some ideas to get you started:
+## Tech Stack
+React · JavaScript · Vite · Tailwind CSS · Framer Motion · Flutter · Dart · Firebase · Node.js · Git · Vercel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- **SessionHub** (Final Year Project): AI-powered academic platform with a React web app and a Flutter mobile app.
+- **FlowSaaS**: SaaS dashboard with global search and multi-tab navigation.
+- **FlowSync AI**: Animated SaaS landing page with Firebase Authentication.
+- **KICKHAUS**: Sneaker e-commerce site with a native Popover API cart drawer.
+
+## Currently
+Frontend Developer Intern at TEYZIX CORE and DecodeLabs. Open to frontend and junior developer roles.
+
+## Contact
+[LinkedIn](https://linkedin.com/in/samanjaved) · samanjaved198@gmail.com
