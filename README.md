@@ -8,9 +8,10 @@ React · JavaScript · Vite · Tailwind CSS · Framer Motion · Flutter · Dart 
 
 ## Featured Projects
 - **SessionHub** (Final Year Project): AI-powered academic platform with a React web app and a Flutter mobile app.
-- **FlowSaaS**: SaaS dashboard with global search and multi-tab navigation.
-- **FlowSync AI**: Animated SaaS landing page with Firebase Authentication.
-- **KICKHAUS**: Sneaker e-commerce site with a native Popover API cart drawer.
+- **FlowSync AI**: Animated SaaS landing page with Firebase Authentication. [Live](https://saas-dashboard-navy-one.vercel.app/)
+- **Wanderly**: Travel booking dashboard with notifications and wishlist. [Live](https://travel-dashboard-liart.vercel.app/)
+- **KICKHAUS**: Sneaker e-commerce site with a native Popover API cart drawer. [Live](https://stattic-webpage.vercel.app/)
+- **Bloom & Brew**: Responsive café website with menu, gallery and booking form. [Live](https://internship-work-six.vercel.app/)
 
 ## Currently
 Frontend Developer Intern at TEYZIX CORE and DecodeLabs. Open to frontend and junior developer roles.
